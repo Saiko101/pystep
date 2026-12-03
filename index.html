@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PySteps</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="#lesson-1">Py<span>Steps</span></a>
+<div class="progress"><progress id="prog" value="0" max="1" aria-label="Course progress"></progress><span id="progText"></span></div></header>
+<div class="grid">
+<nav aria-label="Lessons"><details id="menu" open><summary>Lessons</summary><input type="search" id="search" placeholder="Search lessons" aria-label="Search lessons"><a id="play" href="#playground">Open the playground</a><ol id="list"></ol></details>
+<button class="link" id="wipe">Reset all progress</button></nav>
+<main>
+<div id="kicker" class="kicker"></div>
+<h1 id="title"></h1>
+<article id="text" data-lesson></article>
+<div class="example" data-lesson><pre id="example"></pre></div>
+<button class="link" id="load" data-lesson>Copy example into the editor</button>
+<section class="notes" data-lesson><div><h3>Key points</h3><ul id="points"></ul></div><div><h3>Common mistakes</h3><ul id="mistakes"></ul></div></section>
+<h2 data-lesson>Exercise</h2>
+<ul class="tasks" id="tasks" data-lesson></ul>
+<div class="editor"><pre id="hl" aria-hidden="true"></pre><textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-label="Python code editor"></textarea></div>
+<div class="bar"><button class="btn primary" id="run" disabled>Run code</button><button class="btn" id="reset">Reset code</button><button class="btn" id="solve" data-lesson>Show solution</button><span class="hint">Ctrl/⌘ + Enter runs. Esc, then Tab, leaves the editor.</span></div>
+<pre class="out" id="out" aria-live="polite"></pre>
+<div class="status" id="status" role="status"></div>
+<div class="example" id="solution" hidden><pre id="solText"></pre></div>
+<section data-lesson><h2>Quick check</h2><p id="quizQ"></p><div class="options" id="quizOptions"></div><p id="quizWhy" role="status"></p></section>
+<div class="pager" data-lesson><a class="btn" id="prev">← Previous</a><a class="btn" id="next">Next lesson →</a></div>
+</main></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+<script src="js/helpers.js"></script>
+<script src="js/lessons/01-basics.js"></script>
+<script src="js/lessons/02-flow.js"></script>
+<script src="js/lessons/03-collections.js"></script>
+<script src="js/lessons/04-functions.js"></script>
+<script src="js/lessons/05-objects.js"></script>
+<script src="js/lessons/06-projects.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
